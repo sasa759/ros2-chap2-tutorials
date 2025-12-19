@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>tutorails_plumbing</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="ros2@todo.todo">ros2</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>action_cpp</exec_depend>
+  <exec_depend>action_py</exec_depend>
+  <exec_depend>base_interfaces</exec_depend>
+  <exec_depend>node_cpp</exec_depend>
+  <exec_depend>node_py</exec_depend>
+  <exec_depend>param_cpp</exec_depend>
+  <exec_depend>server_object_py</exec_depend>
+  <exec_depend>server_cpp</exec_depend>
+  <exec_depend>topic_demo_py</exec_depend>
+  <exec_depend>topic_demo_cpp</exec_depend>
+
+
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
